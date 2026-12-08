@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal coursework webpage for Tianyin Han, focused on networking and distributed computing.">
+  <title>Tianyin Han | Computing Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="Tianyin Han, back to top">TH<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#topics">Topics</a>
+        <a href="#network">Network</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="top" aria-labelledby="hero-title">
+      <p class="eyebrow">Personal webpage · CSI205TC</p>
+      <h1 id="hero-title">Hello, I’m<br><span>Tianyin Han.</span></h1>
+      <p class="lead">A computing student exploring how networks carry data and how distributed systems process it.</p>
+      <a class="button" href="#topics">Explore the topics <span aria-hidden="true">↗</span></a>
+      <div class="hero-art" aria-hidden="true"><span class="node n1"></span><span class="node n2"></span><span class="node n3"></span><span class="node n4"></span><span class="route r1"></span><span class="route r2"></span><span class="route r3"></span></div>
+    </section>
+    <section class="section soft" id="about" aria-labelledby="about-title">
+      <div class="wrap split">
+        <div><p class="eyebrow">About</p><h2 id="about-title">Learning by building and measuring.</h2></div>
+        <p>This page presents the subjects of my networking and distributed computing coursework. It also serves as a real website for observing DNS lookup, latency, routing, and web protocols after publication on GitHub Pages.</p>
+      </div>
+    </section>
+    <section class="section wrap" id="topics" aria-labelledby="topics-title">
+      <p class="eyebrow">What I am studying</p>
+      <h2 id="topics-title">Five connected topics</h2>
+      <div class="cards">
+        <article class="card"><span class="number">01 / Networking</span><h3>Video streaming</h3><p>Comparing TCP and UDP while observing the packets that carry video.</p></article>
+        <article class="card"><span class="number">02 / Web</span><h3>Web delivery</h3><p>Exploring how a browser finds and connects to this page.</p></article>
+        <article class="card"><span class="number">03 / Python</span><h3>MapReduce</h3><p>Breaking word counts into mapping, grouping, and reduction.</p></article>
+        <article class="card"><span class="number">04 / Data</span><h3>Hadoop & Spark</h3><p>Comparing two ways to process the same dataset.</p></article>
+        <article class="card"><span class="number">05 / ML</span><h3>Machine learning</h3><p>Preparing data, training a model, and evaluating predictions with Spark.</p></article>
+      </div>
+    </section>
+    <section class="section dark" id="network" aria-labelledby="network-title">
+      <div class="wrap split">
+        <div><p class="eyebrow">Network analysis</p><h2 id="network-title">What happens when this page opens?</h2></div>
+        <p>A browser resolves the site’s domain, establishes a connection, and requests its files over HTTPS. The coursework report will document real measurements from the deployed site, including DNS, ping, route tracing, and packet capture.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>Tianyin Han · CSI205TC</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
